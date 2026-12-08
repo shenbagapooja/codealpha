@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelGallery | Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Pixel<span>Gallery.</span></h1>
+        <p>Capture the beauty of every moment</p>
+    </header>
+
+    <!-- Main Section -->
+    <main class="container">
+
+        <section class="intro">
+            <h2>Explore Our Gallery</h2>
+            <p>A collection of beautiful moments and places.</p>
+        </section>
+
+        <!-- Category Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="travel">Travel</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="animals">Animals</button>
+        </div>
+
+        <!-- Image Gallery -->
+        <section class="gallery">
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" alt="Beautiful mountain lake">
+                <div class="image-info">
+                    <h3>Mountain Escape</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Beautiful travel landscape">
+                <div class="image-info">
+                    <h3>Adventure Time</h3>
+                    <p>Travel</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800" alt="Modern architecture">
+                <div class="image-info">
+                    <h3>Modern Design</h3>
+                    <p>Architecture</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=800" alt="Beautiful fox">
+                <div class="image-info">
+                    <h3>Wild Beauty</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Green forest">
+                <div class="image-info">
+                    <h3>Forest Dreams</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800" alt="Beautiful lake and mountains">
+                <div class="image-info">
+                    <h3>Lake Journey</h3>
+                    <p>Travel</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800" alt="White modern building">
+                <div class="image-info">
+                    <h3>Creative Spaces</h3>
+                    <p>Architecture</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800" alt="Lion in the wild">
+                <div class="image-info">
+                    <h3>Wildlife World</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="Selected gallery image">
+            <h3 id="lightboxTitle"></h3>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 PixelGallery. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
