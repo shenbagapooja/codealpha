@@ -1,0 +1,455 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Aspiring Software Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#home" class="logo">P.</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+
+        <div class="hero-content reveal">
+            <p class="eyebrow">PORTFOLIO · 2026</p>
+
+            <h1>
+                Creating with<br>
+                <span>curiosity</span> & purpose.
+            </h1>
+
+            <p class="hero-description">
+                Hello, I'm Shenbaga Pooja.
+                An aspiring software developer exploring the art
+                of turning ideas into meaningful digital experiences.
+            </p>
+
+            <a href="#projects" class="primary-button">
+                Explore my work <span>↗</span>
+            </a>
+        </div>
+
+        <div class="hero-art reveal">
+
+            <!-- LUXURY BUTTERFLY AND FLOWING RIBBON -->
+            <svg class="butterfly-art"
+                 viewBox="0 0 520 580"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+                    <linearGradient id="wingGradient" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#AC8968"/>
+                        <stop offset="55%" stop-color="#93785B"/>
+                        <stop offset="100%" stop-color="#60442F"/>
+                    </linearGradient>
+
+                    <linearGradient id="ribbonGradient" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#AC8968"/>
+                        <stop offset="100%" stop-color="#60442F"/>
+                    </linearGradient>
+                </defs>
+
+                <!-- Butterfly wings -->
+                <g class="butterfly-wings">
+
+                    <path d="M255 260
+                    C215 190 130 105 75 135
+                    C15 165 85 285 210 310
+                    C145 320 105 395 160 420
+                    C205 445 250 360 260 300Z"
+                    fill="url(#wingGradient)"/>
+
+                    <path d="M265 260
+                    C305 190 390 105 445 135
+                    C505 165 435 285 310 310
+                    C375 320 415 395 360 420
+                    C315 445 270 360 260 300Z"
+                    fill="url(#wingGradient)"/>
+
+                    <!-- Wing details -->
+                    <g fill="none" stroke="#E9DFD2"
+                       stroke-width="1.2" opacity="0.55">
+
+                        <path d="M255 270 Q170 195 80 150"/>
+                        <path d="M250 285 Q160 280 100 250"/>
+                        <path d="M255 300 Q180 340 165 405"/>
+
+                        <path d="M265 270 Q350 195 440 150"/>
+                        <path d="M270 285 Q360 280 420 250"/>
+                        <path d="M265 300 Q340 340 355 405"/>
+                    </g>
+
+                    <!-- Butterfly body -->
+                    <path d="M260 235
+                    C248 285 251 345 260 375
+                    C269 345 272 285 260 235Z"
+                    fill="#493324"/>
+
+                    <path d="M258 242 Q225 200 210 198"
+                    fill="none" stroke="#493324" stroke-width="2"/>
+
+                    <path d="M262 242 Q295 200 310 198"
+                    fill="none" stroke="#493324" stroke-width="2"/>
+
+                </g>
+
+                <!-- Thin flowing ribbon -->
+                <path class="ribbon"
+                    d="M260 370
+                    C225 415 320 430 300 475
+                    C280 520 190 480 155 530
+                    C125 570 195 570 225 545"
+                    fill="none"
+                    stroke="url(#ribbonGradient)"
+                    stroke-width="2"
+                    stroke-linecap="round"/>
+
+                <path class="ribbon"
+                    d="M262 375
+                    C310 415 220 455 255 490
+                    C290 525 360 500 385 550"
+                    fill="none"
+                    stroke="#93785B"
+                    stroke-width="1.5"
+                    stroke-linecap="round"/>
+
+            </svg>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>DESIGNING MY OWN PATH</span>
+            <a href="#about">SCROLL TO DISCOVER ↓</a>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+
+        <div class="section-heading reveal">
+            <p class="eyebrow">01 / ABOUT ME</p>
+            <h2>A little about<br><span>who I am.</span></h2>
+        </div>
+
+        <div class="about-content reveal">
+            <div class="about-label">THE PERSON BEHIND THE CODE</div>
+
+            <div class="about-text">
+                <p>
+                    I'm a second-year Artificial Intelligence and
+                    Data Science student with an interest in software
+                    development and technology.
+                </p>
+
+                <p>
+                    I enjoy exploring new technologies, building
+                    practical projects and transforming simple ideas
+                    into functional digital experiences.
+                </p>
+
+                <p>
+                    I'm continuously learning, experimenting and
+                    working towards becoming a skilled software developer.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    Let's connect <span>↗</span>
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+
+        <div class="section-heading reveal">
+            <p class="eyebrow">02 / MY TOOLKIT</p>
+            <h2>Skills & <span>interests.</span></h2>
+            <p class="section-description">
+                Technologies I'm learning and using to bring ideas to life.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card reveal">
+                <span class="skill-number">01</span>
+                <h3>Programming</h3>
+                <p>Python · Java</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-number">02</span>
+                <h3>Web Development</h3>
+                <p>HTML · CSS · JavaScript</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-number">03</span>
+                <h3>Frameworks</h3>
+                <p>Flask · React</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-number">04</span>
+                <h3>Database</h3>
+                <p>SQLite · Basic SQL</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+
+        <div class="section-heading reveal">
+            <p class="eyebrow">03 / SELECTED WORK</p>
+            <h2>Things I've <span>created.</span></h2>
+            <p class="section-description">
+                A collection of projects that represent my learning journey.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card reveal">
+                <div class="project-image spend-image">
+                    <span>01</span>
+                    <div class="project-preview">
+                        <p>SPENDSCOPE</p>
+                        <h3>Manage. Track. Grow.</h3>
+                    </div>
+                </div>
+
+                <div class="project-info">
+                    <div>
+                        <h3>SpendScope</h3>
+                        <p>Personal Expense Tracker</p>
+                    </div>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <p class="project-description">
+                    A Flask-based expense tracking application
+                    designed to manage expenses, monitor spending
+                    and visualize financial activity.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>SQLite</span>
+                </div>
+            </article>
+
+
+            <article class="project-card reveal">
+                <div class="project-image edutrack-image">
+                    <span>02</span>
+                    <div class="project-preview">
+                        <p>EDUTRACK</p>
+                        <h3>Understand. Improve. Achieve.</h3>
+                    </div>
+                </div>
+
+                <div class="project-info">
+                    <div>
+                        <h3>EduTrack</h3>
+                        <p>Academic Management System</p>
+                    </div>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <p class="project-description">
+                    A student management system for attendance,
+                    marks, academic analytics and student risk prediction.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>SQLite</span>
+                </div>
+            </article>
+
+
+            <article class="project-card reveal">
+                <div class="project-image notes-image">
+                    <span>03</span>
+                    <div class="project-preview">
+                        <p>NOTESPACE</p>
+                        <h3>Capture. Organize. Create.</h3>
+                    </div>
+                </div>
+
+                <div class="project-info">
+                    <div>
+                        <h3>NoteSpace</h3>
+                        <p>Personal Notes Application</p>
+                    </div>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <p class="project-description">
+                    A React-based notes application created to
+                    organize and manage personal notes with a
+                    simple and clean interface.
+                </p>
+
+                <div class="project-tags">
+                    <span>React</span>
+                    <span>JavaScript</span>
+                    <span>CSS</span>
+                </div>
+            </article>
+
+
+            <article class="project-card reveal">
+                <div class="project-image crystal-image">
+                    <span>04</span>
+                    <div class="project-preview">
+                        <p>CRYSTALTECH</p>
+                        <h3>Digital. Modern. Simple.</h3>
+                    </div>
+                </div>
+
+                <div class="project-info">
+                    <div>
+                        <h3>CrystalTech</h3>
+                        <p>Website Design</p>
+                    </div>
+                    <span class="project-arrow">↗</span>
+                </div>
+
+                <p class="project-description">
+                    A responsive website developed as part of
+                    my frontend internship experience.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESUME -->
+    <section class="resume-section" id="resume">
+
+        <div class="resume-content reveal">
+            <p class="eyebrow">04 / MY JOURNEY</p>
+
+            <h2>Curiosity is where<br>
+                <span>growth begins.</span>
+            </h2>
+
+            <p>
+                Every project, every challenge and every new skill
+                is another step in my journey.
+            </p>
+
+            <a href="resume.pdf" class="primary-button" download>
+                Download Resume <span>↓</span>
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading reveal">
+            <p class="eyebrow">05 / GET IN TOUCH</p>
+            <h2>Let's create something<br>
+                <span>meaningful.</span>
+            </h2>
+
+            <p class="section-description">
+                Have an opportunity, an idea or just want to connect?
+                I'd love to hear from you.
+            </p>
+        </div>
+
+        <div class="contact-content reveal">
+
+            <div class="contact-details">
+                <p>GET IN TOUCH</p>
+                <a href="mailto:your-email@example.com">
+                    your-email@example.com
+                </a>
+            </div>
+
+            <form id="contactForm">
+
+                <input type="text" id="name"
+                    placeholder="Your name" required>
+
+                <input type="email" id="email"
+                    placeholder="Your email" required>
+
+                <textarea id="message"
+                    placeholder="Tell me something..." required></textarea>
+
+                <button type="submit" class="primary-button">
+                    Send a message <span>↗</span>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="footer-logo">P.</a>
+
+        <p>Designed with intention. Built with curiosity.</p>
+
+        <span>© 2026 Shenbaga Pooja</span>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
